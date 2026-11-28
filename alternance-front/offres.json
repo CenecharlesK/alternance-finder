@@ -1,5 +1,17 @@
 [
  {
+  "id": "6b099851171cda10bc30def9",
+  "entreprise": "INSTITUT FRANCAIS DE FORMATION PROFESSIONNELLE A&A",
+  "poste": "Technicien / Technicienne réseau informatique",
+  "lieu": "9 ALLEE DE L'ARCHE 92400 COURBEVOIE",
+  "contrat": "Apprentissage",
+  "duree": 24,
+  "publie": "2026-11-27T14:48:49.572Z",
+  "expiration": "2027-01-27T00:00:00.000Z",
+  "domaine": "Systèmes, réseaux & support",
+  "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6b099851171cda10bc30def9/technicien-technicienne-réseau-informatique"
+ },
+ {
   "id": "6b08baeb01bbb0090c4b3f12",
   "entreprise": "MUTUELLE GENERALE EDUCATION NATIONALE",
   "poste": "Alternance Data & IA Chargé·e de la Qualité des Données H/F",
@@ -22,18 +34,6 @@
   "expiration": "2027-01-26T00:00:00.000Z",
   "domaine": "Systèmes, réseaux & support",
   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6b08448173741f560d637060/technicien-ne-support-informatique-systèmes-réseaux-et-sécurité"
- },
- {
-  "id": "6b08bae601bbb0090c4b3e56",
-  "entreprise": "ONET AIRPORT SERVICES PROVINCE",
-  "poste": "Alternance Chef de Projet Si Métier Junior H/F",
-  "lieu": "95700 Roissy-en-France",
-  "contrat": "Apprentissage, Professionnalisation",
-  "duree": null,
-  "publie": "2026-11-26T10:48:30.000Z",
-  "expiration": "2027-01-26T10:48:30.000Z",
-  "domaine": "Gestion de projet & produit",
-  "url": "https://r.holeest.com/redirect?jd_token=IcDiyJ&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F85906094.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Binformatique%26utm_content%3Dfluxbonnealternance%26utm_term%3D85906094"
  },
  {
   "id": "6b08ba0601bbb0090c4b3dfe",
@@ -178,18 +178,6 @@
   "expiration": "2027-01-19T00:00:00.000Z",
   "domaine": "Systèmes, réseaux & support",
   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6afed71232bf900d7197aff6/technicien-ne-support-informatique-assistance-et-services-it"
- },
- {
-  "id": "6afe2efdde83093b496e9c8d",
-  "entreprise": "CARGLASS S.A.S.",
-  "poste": "Alternant Business Développeur H/F",
-  "lieu": "92400 Courbevoie",
-  "contrat": "Apprentissage, Professionnalisation",
-  "duree": 12,
-  "publie": "2026-11-18T16:37:20.000Z",
-  "expiration": "2027-01-18T16:37:20.000Z",
-  "domaine": "Développement",
-  "url": "https://r.holeest.com/redirect?jd_token=GjBA63&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F85663107.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Bcommerce%26utm_content%3Dfluxbonnealternance%26utm_term%3D85663107"
  },
  {
   "id": "6aff7fabde83093b496e9ff8",
