@@ -1,5 +1,17 @@
 [
  {
+  "id": "6b0b5de3dfc2c41b753ed86f",
+  "entreprise": "CAPGEMINI",
+  "poste": "Data Business Analyste Confirmé H/F",
+  "lieu": "92130 Issy-les-Moulineaux",
+  "contrat": "Apprentissage, Professionnalisation",
+  "duree": 24,
+  "publie": "2026-11-27T23:06:41.000Z",
+  "expiration": "2027-01-27T23:06:41.000Z",
+  "domaine": "Data & IA",
+  "url": "https://r.holeest.com/redirect?jd_token=ISpWxu&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F85958210.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2B%7Bseo_domain%7D%26utm_content%3Dfluxbonnealternance%26utm_term%3D85958210"
+ },
+ {
   "id": "6b099851171cda10bc30def9",
   "entreprise": "INSTITUT FRANCAIS DE FORMATION PROFESSIONNELLE A&A",
   "poste": "Technicien / Technicienne réseau informatique",
@@ -430,17 +442,5 @@
   "expiration": "2026-12-28T19:36:04.943Z",
   "domaine": "Systèmes, réseaux & support",
   "url": "https://inserm.softy.pro/offre/212913?idt=5&h=2129130"
- },
- {
-  "id": "6ae27faaec4f5594ab3fbd11",
-  "entreprise": "CAPGEMINI",
-  "poste": "Data Business Analyste Confirmé H/F",
-  "lieu": "92130 Issy-les-Moulineaux",
-  "contrat": "Apprentissage, Professionnalisation",
-  "duree": 24,
-  "publie": "2026-10-28T18:05:13.000Z",
-  "expiration": "2026-12-28T18:05:13.000Z",
-  "domaine": "Data & IA",
-  "url": "https://r.holeest.com/redirect?jd_token=BTunDp&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F84912582.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2B%7Bseo_domain%7D%26utm_content%3Dfluxbonnealternance%26utm_term%3D84912582"
  }
 ]
