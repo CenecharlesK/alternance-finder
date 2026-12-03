@@ -1,15 +1,99 @@
 [
  {
-  "id": "6b0e00e6dfc2c41b753edf1e",
+  "id": "6b10a3ee4ff2f5008fffcf69",
+  "entreprise": "PARIS HABITAT-OPH",
+  "poste": "Alternance - Concepteur - Développeur Salesforce H/F",
+  "lieu": "75001 Paris",
+  "contrat": "Apprentissage, Professionnalisation",
+  "duree": 24,
+  "publie": "2026-12-02T12:34:19.000Z",
+  "expiration": "2027-02-02T12:34:19.000Z",
+  "domaine": "Développement",
+  "url": "https://r.holeest.com/redirect?jd_token=JYl3Rv&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F86094407.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Binformatique%26utm_content%3Dfluxbonnealternance%26utm_term%3D86094407"
+ },
+ {
+  "id": "6b10a3f04ff2f5008fffcfac",
+  "entreprise": "Effy",
+  "poste": "Alternance - Chargé de Projet IA & Automatisation H/F",
+  "lieu": "75001 Paris",
+  "contrat": "Apprentissage, Professionnalisation",
+  "duree": null,
+  "publie": "2026-12-02T11:10:43.000Z",
+  "expiration": "2027-02-02T11:10:43.000Z",
+  "domaine": "Data & IA",
+  "url": "https://r.holeest.com/redirect?jd_token=JXjR4o&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F86089226.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Brecherche%26utm_content%3Dfluxbonnealternance%26utm_term%3D86089226"
+ },
+ {
+  "id": "6b0ff7b977ee65eb6bc92d1c",
+  "entreprise": "ITIC PARIS",
+  "poste": "Alternant(e) Technicien(ne) Support Informatique – Digital Workplace, Systèmes et Réseaux",
+  "lieu": "190b Boulevard de Charonne 75020 Paris",
+  "contrat": "Apprentissage",
+  "duree": 12,
+  "publie": "2026-12-02T10:49:29.158Z",
+  "expiration": "2027-02-02T00:00:00.000Z",
+  "domaine": "Systèmes, réseaux & support",
+  "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6b0ff7b977ee65eb6bc92d1c/alternant-e-technicien-ne-support-informatique-digital-workplace-systèmes-et-réseaux"
+ },
+ {
+  "id": "6b0ff71c77ee65eb6bc92ce4",
+  "entreprise": "FERT",
+  "poste": "Apprenti(e) support numérique, informatique et gestion documentaire en alternance",
+  "lieu": "5 RUE JOSEPH ET MARIE HACKIN 75016 PARIS",
+  "contrat": "Apprentissage",
+  "duree": 12,
+  "publie": "2026-12-02T10:46:52.872Z",
+  "expiration": "2027-02-02T00:00:00.000Z",
+  "domaine": "Systèmes, réseaux & support",
+  "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6b0ff71c77ee65eb6bc92ce4/apprenti-e-support-numérique-informatique-et-gestion-documentaire-en-alternance"
+ },
+ {
+  "id": "6b10a3334ff2f5008fffcf03",
+  "entreprise": "CAPIVISION",
+  "poste": "Assistant(e) de gestion - CAR DATA SA - 92 - IGF F/H",
+  "lieu": "92100 Boulogne-Billancourt",
+  "contrat": "Apprentissage",
+  "duree": 12,
+  "publie": "2026-12-01T11:11:53.000Z",
+  "expiration": "2027-02-01T11:11:53.000Z",
+  "domaine": "Data & IA",
+  "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179911347W?xtor=#at_medium=affiliate&at_campaign=Export_offres_la_bonne_alternance&at_type=partenaire_export"
+ },
+ {
+  "id": "6b0f5567dfc2c41b753eebd2",
+  "entreprise": "COMPAGNIE DE SAINT-GOBAIN",
+  "poste": "Alternant développement de solutions IA (h/f) (H/F)",
+  "lieu": "92400 Courbevoie",
+  "contrat": "Apprentissage",
+  "duree": 24,
+  "publie": "2026-12-01T07:45:55.693Z",
+  "expiration": "2027-02-01T07:45:55.693Z",
+  "domaine": "Data & IA",
+  "url": "https://joinus.saint-gobain.com/description?nPostingTargetId=332242&id=Q2FFK026203F3VBQBLO7V8M1O&LG=FR&languageSelect=FR&cType=JobBoard&sType=FranceTravail"
+ },
+ {
+  "id": "6b0f5260dfc2c41b753ee707",
+  "entreprise": "CARREFOUR HYPERMARCHES",
+  "poste": "Data - Business Analyst Pricing - en Alternance H/F",
+  "lieu": "91300 Massy",
+  "contrat": "Apprentissage, Professionnalisation",
+  "duree": null,
+  "publie": "2026-11-30T22:02:48.000Z",
+  "expiration": "2027-01-30T22:02:48.000Z",
+  "domaine": "Data & IA",
+  "url": "https://r.holeest.com/redirect?jd_token=JsnJil&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F86020166.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2B%7Bseo_domain%7D%26utm_content%3Dfluxbonnealternance%26utm_term%3D86020166"
+ },
+ {
+  "id": "6b0f529edfc2c41b753ee974",
   "entreprise": "POISSON",
-  "poste": "Assistant Informatique Support & Systèmes H/F",
+  "poste": "Assistant(e) Informatique Support & Systèmes (H/F)",
   "lieu": "Rue de Maison-rouge 77220 Gretz-Armainvilliers",
   "contrat": "Apprentissage, Professionnalisation",
   "duree": null,
-  "publie": "2026-11-30T14:42:27.000Z",
-  "expiration": "2027-01-30T14:42:27.000Z",
+  "publie": "2026-11-30T14:42:03.000Z",
+  "expiration": "2027-01-30T14:42:03.000Z",
   "domaine": "Systèmes, réseaux & support",
-  "url": "https://r.holeest.com/redirect?jd_token=Jpr0gG&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F86008371.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Binformatique%26utm_content%3Dfluxbonnealternance%26utm_term%3D86008371"
+  "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6b0f529edfc2c41b753ee974/assistant-e-informatique-support-amp-systèmes-h-f"
  },
  {
   "id": "6b0e00e3dfc2c41b753eded5",
@@ -22,18 +106,6 @@
   "expiration": "2027-01-30T14:00:56.000Z",
   "domaine": "Data & IA",
   "url": "https://r.holeest.com/redirect?jd_token=JoNNB7&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F86006276.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2B%7Bseo_domain%7D%26utm_content%3Dfluxbonnealternance%26utm_term%3D86006276"
- },
- {
-  "id": "6b0d72e5e33cb2468cfd4ef2",
-  "entreprise": "CARREFOUR HYPERMARCHES",
-  "poste": "Data/Business Analyst Pricing (F/H) - en Alternance",
-  "lieu": "91300 Massy",
-  "contrat": "Apprentissage, Professionnalisation",
-  "duree": 0,
-  "publie": "2026-11-30T12:58:13.000Z",
-  "expiration": "2026-12-28T12:58:13.000Z",
-  "domaine": "Data & IA",
-  "url": "https://www.aplitrak.com/?adid=U2FicmluYS5Mb3JlZG9uLjg2OTk5LjEzNjgwQGNhcnJlZm91ci5hcGxpdHJhay5jb20"
  },
  {
   "id": "6b0d0d8f33f25cc5664c74d6",
@@ -60,18 +132,6 @@
   "url": "https://www.iquesta.com/Offre-Alternance-Outils-Ia-Pour-Le-Batiment-Lyon-artelia-348258.html"
  },
  {
-  "id": "6abd880bd46e986892b9e15f",
-  "entreprise": "CARREFOUR HYPERMARCHES",
-  "poste": "Data Engineer - en Alternance H/F",
-  "lieu": "91300 Massy",
-  "contrat": "Apprentissage, Professionnalisation",
-  "duree": null,
-  "publie": "2026-11-29T22:10:56.000Z",
-  "expiration": "2027-01-29T22:10:56.000Z",
-  "domaine": "Data & IA",
-  "url": "https://r.holeest.com/redirect?jd_token=qrSFUt&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F83892083.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2B%7Bseo_domain%7D%26utm_content%3Dfluxbonnealternance%26utm_term%3D83892083"
- },
- {
   "id": "6aa86fe99dceff7dd4b89948",
   "entreprise": "VULCAIN ENGINEERING GROUP",
   "poste": "Data Specialist Junior H/F",
@@ -82,18 +142,6 @@
   "expiration": "2027-01-29T22:05:57.000Z",
   "domaine": "Data & IA",
   "url": "https://r.holeest.com/redirect?jd_token=Hlo1rw&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F80733348.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2B%7Bseo_domain%7D%26utm_content%3Dfluxbonnealternance%26utm_term%3D80733348"
- },
- {
-  "id": "6b0b5de3dfc2c41b753ed86f",
-  "entreprise": "CAPGEMINI",
-  "poste": "Data Business Analyste Confirmé H/F",
-  "lieu": "92130 Issy-les-Moulineaux",
-  "contrat": "Apprentissage, Professionnalisation",
-  "duree": 24,
-  "publie": "2026-11-27T23:06:41.000Z",
-  "expiration": "2027-01-27T23:06:41.000Z",
-  "domaine": "Data & IA",
-  "url": "https://r.holeest.com/redirect?jd_token=ISpWxu&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F85958210.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2B%7Bseo_domain%7D%26utm_content%3Dfluxbonnealternance%26utm_term%3D85958210"
  },
  {
   "id": "6b099851171cda10bc30def9",
@@ -168,16 +216,16 @@
   "url": "https://jobs.layan.eu/fr/offer-of-layan-1-no-119068/56"
  },
  {
-  "id": "6b0736c29d3bbf8c22629d69",
-  "entreprise": "BOULEVARD VISION",
-  "poste": "Web marketer",
-  "lieu": "58 BOULEVARD DE MAGENTA 75010 PARIS",
-  "contrat": "Apprentissage",
-  "duree": 12,
-  "publie": "2026-11-25T19:28:01.994Z",
-  "expiration": "2027-01-25T00:00:00.000Z",
-  "domaine": "Développement",
-  "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6b0736c29d3bbf8c22629d69/web-marketer"
+  "id": "6b0fc7214ff2f5008fffcdea",
+  "entreprise": "RATP",
+  "poste": "Stage Ingénieur Systèmes d'Information Géographique (SIG)",
+  "lieu": "94120 Fontenay-sous-Bois",
+  "contrat": "Apprentissage, Professionnalisation",
+  "duree": null,
+  "publie": "2026-11-25T23:06:24.000Z",
+  "expiration": "2027-01-25T23:06:24.000Z",
+  "domaine": "Systèmes, réseaux & support",
+  "url": "https://www.meteojob.com/jobs/57154073?utm_source=labonnealternance&utm_medium=aggregator-free&utm_campaign=alternance"
  },
  {
   "id": "6b07695601bbb0090c4b3861",
@@ -242,7 +290,7 @@
  {
   "id": "6aa1d8d40d35903fc267c44d",
   "entreprise": "ETAM LINGERIE",
-  "poste": "Assistant·e Product Owner CRM - Alternance Octobre 2026 H/F",
+  "poste": "Assistant·e Product Owner CRM - Alternance Octobre 2026 - Groupe Etam H/F",
   "lieu": "92110 Clichy",
   "contrat": "Apprentissage, Professionnalisation",
   "duree": null,
@@ -324,18 +372,6 @@
   "url": "https://r.holeest.com/redirect?jd_token=GQx50t&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F80260796.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2B%7Bseo_domain%7D%26utm_content%3Dfluxbonnealternance%26utm_term%3D80260796"
  },
  {
-  "id": "6afb8bf2ed6b081e276177fb",
-  "entreprise": "BOLTING",
-  "poste": "Alternance Data Analyst H/F",
-  "lieu": "92110 Clichy",
-  "contrat": "Apprentissage, Professionnalisation",
-  "duree": 12,
-  "publie": "2026-11-16T18:18:21.000Z",
-  "expiration": "2027-01-16T18:18:21.000Z",
-  "domaine": "Data & IA",
-  "url": "https://r.holeest.com/redirect?jd_token=FRqPMX&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F85562355.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2B%7Bseo_domain%7D%26utm_content%3Dfluxbonnealternance%26utm_term%3D85562355"
- },
- {
   "id": "6afcdca1ed6b081e27617b7a",
   "entreprise": "BRAIN NETWORKS",
   "poste": "Administrateur Systèmes Microsoft F/H",
@@ -406,18 +442,6 @@
   "expiration": "2027-01-12T00:00:00.000Z",
   "domaine": "Cybersécurité",
   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6af5eaa7c3367d6aa4c193d7/développeur-développeuse-de-sécurité-des-systèmes-d-information"
- },
- {
-  "id": "6a7658310f924fc95a1131d4",
-  "entreprise": "SPIE GLOBAL SERVICES ENERGY",
-  "poste": "Apprenti Data Ingénieur H/F",
-  "lieu": "95000 Cergy",
-  "contrat": "Apprentissage, Professionnalisation",
-  "duree": 24,
-  "publie": "2026-11-07T22:08:18.000Z",
-  "expiration": "2027-01-07T22:08:18.000Z",
-  "domaine": "Data & IA",
-  "url": "https://r.holeest.com/redirect?jd_token=pJ4gJI&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F82130810.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Blogistique%26utm_content%3Dfluxbonnealternance%26utm_term%3D82130810"
  },
  {
   "id": "6a9f35f6200ee040c1191cc5",
