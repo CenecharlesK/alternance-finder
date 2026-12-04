@@ -216,18 +216,6 @@
   "url": "https://jobs.layan.eu/fr/offer-of-layan-1-no-119068/56"
  },
  {
-  "id": "6b0fc7214ff2f5008fffcdea",
-  "entreprise": "RATP",
-  "poste": "Stage Ingénieur Systèmes d'Information Géographique (SIG)",
-  "lieu": "94120 Fontenay-sous-Bois",
-  "contrat": "Apprentissage, Professionnalisation",
-  "duree": null,
-  "publie": "2026-11-25T23:06:24.000Z",
-  "expiration": "2027-01-25T23:06:24.000Z",
-  "domaine": "Systèmes, réseaux & support",
-  "url": "https://www.meteojob.com/jobs/57154073?utm_source=labonnealternance&utm_medium=aggregator-free&utm_campaign=alternance"
- },
- {
   "id": "6b07695601bbb0090c4b3861",
   "entreprise": "CONSTELLATION",
   "poste": "Alternant Administrateur Cloud et Sécurité H/F",
@@ -250,6 +238,18 @@
   "expiration": "2027-01-25T10:03:29.263Z",
   "domaine": "Systèmes, réseaux & support",
   "url": "https://arkema-france.contactrh.com/jobs/6469/44594313"
+ },
+ {
+  "id": "6b11f4884ff2f5008fffd7d7",
+  "entreprise": "Ministère de l'Intérieur",
+  "poste": "Apprenti(e)- ingénieur ou étudiant en Master 2 spécialisé en data Engineering / systèmes d’information et valorisation des données environnementales",
+  "lieu": "92130 Issy-les-Moulineaux",
+  "contrat": "Apprentissage",
+  "duree": 24,
+  "publie": "2026-11-24T11:04:09.000Z",
+  "expiration": "2027-02-14T23:00:00.000Z",
+  "domaine": "Data & IA",
+  "url": "https://www.pass.fonction-publique.gouv.fr/offre/apprentie-ingenieur-ou-etudiant-en-master-2-specialise-en-data-engineering-systemes"
  },
  {
   "id": "6b061abede83093b496ecbe8",
