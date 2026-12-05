@@ -1,5 +1,29 @@
 [
  {
+  "id": "6b13491f2cebe08e43e783b3",
+  "entreprise": "COMPAGNIE DES ALPES",
+  "poste": "ALTERNANT(E) GOUVERNANCE, RISQUES ET CONFORMITÉ / CONTRÔLE SSI - H/F",
+  "lieu": "75009 Paris 9e Arrondissement",
+  "contrat": "Apprentissage",
+  "duree": 12,
+  "publie": "2026-12-04T19:33:59.053Z",
+  "expiration": "2027-02-04T19:33:59.053Z",
+  "domaine": "Cybersécurité",
+  "url": "https://compagniedesalpes.softy.pro/offre/230574?idt=5&h=2305740"
+ },
+ {
+  "id": "6b1346b22cebe08e43e78068",
+  "entreprise": "KPMG",
+  "poste": "Alternance - Audit des Systèmes d'Information H/F",
+  "lieu": "92400 Courbevoie",
+  "contrat": "Apprentissage, Professionnalisation",
+  "duree": null,
+  "publie": "2026-12-04T11:55:21.000Z",
+  "expiration": "2027-02-04T11:55:21.000Z",
+  "domaine": "Systèmes, réseaux & support",
+  "url": "https://r.holeest.com/redirect?jd_token=KCPXNu&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F86182675.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Binformatique%26utm_content%3Dfluxbonnealternance%26utm_term%3D86182675"
+ },
+ {
   "id": "6b10a3ee4ff2f5008fffcf69",
   "entreprise": "PARIS HABITAT-OPH",
   "poste": "Alternance - Concepteur - Développeur Salesforce H/F",
@@ -12,18 +36,6 @@
   "url": "https://r.holeest.com/redirect?jd_token=JYl3Rv&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F86094407.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Binformatique%26utm_content%3Dfluxbonnealternance%26utm_term%3D86094407"
  },
  {
-  "id": "6b10a3f04ff2f5008fffcfac",
-  "entreprise": "Effy",
-  "poste": "Alternance - Chargé de Projet IA & Automatisation H/F",
-  "lieu": "75001 Paris",
-  "contrat": "Apprentissage, Professionnalisation",
-  "duree": null,
-  "publie": "2026-12-02T11:10:43.000Z",
-  "expiration": "2027-02-02T11:10:43.000Z",
-  "domaine": "Data & IA",
-  "url": "https://r.holeest.com/redirect?jd_token=JXjR4o&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F86089226.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Brecherche%26utm_content%3Dfluxbonnealternance%26utm_term%3D86089226"
- },
- {
   "id": "6b0ff7b977ee65eb6bc92d1c",
   "entreprise": "ITIC PARIS",
   "poste": "Alternant(e) Technicien(ne) Support Informatique – Digital Workplace, Systèmes et Réseaux",
@@ -34,18 +46,6 @@
   "expiration": "2027-02-02T00:00:00.000Z",
   "domaine": "Systèmes, réseaux & support",
   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6b0ff7b977ee65eb6bc92d1c/alternant-e-technicien-ne-support-informatique-digital-workplace-systèmes-et-réseaux"
- },
- {
-  "id": "6b0ff71c77ee65eb6bc92ce4",
-  "entreprise": "FERT",
-  "poste": "Apprenti(e) support numérique, informatique et gestion documentaire en alternance",
-  "lieu": "5 RUE JOSEPH ET MARIE HACKIN 75016 PARIS",
-  "contrat": "Apprentissage",
-  "duree": 12,
-  "publie": "2026-12-02T10:46:52.872Z",
-  "expiration": "2027-02-02T00:00:00.000Z",
-  "domaine": "Systèmes, réseaux & support",
-  "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6b0ff71c77ee65eb6bc92ce4/apprenti-e-support-numérique-informatique-et-gestion-documentaire-en-alternance"
  },
  {
   "id": "6b10a3334ff2f5008fffcf03",
@@ -106,30 +106,6 @@
   "expiration": "2027-01-30T14:00:56.000Z",
   "domaine": "Data & IA",
   "url": "https://r.holeest.com/redirect?jd_token=JoNNB7&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F86006276.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2B%7Bseo_domain%7D%26utm_content%3Dfluxbonnealternance%26utm_term%3D86006276"
- },
- {
-  "id": "6b0d0d8f33f25cc5664c74d6",
-  "entreprise": "AXEM IA",
-  "poste": "Alternance Chef de projet IA (H/F) : ton premier vrai client, dès décembre",
-  "lieu": "3 RUE FRANCOISE DOLTO 75013 PARIS",
-  "contrat": "Apprentissage",
-  "duree": 12,
-  "publie": "2026-11-30T05:45:51.484Z",
-  "expiration": "2027-02-01T00:00:00.000Z",
-  "domaine": "Data & IA",
-  "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6b0d0d8f33f25cc5664c74d6/alternance-chef-de-projet-ia-h-f-ton-premier-vrai-client-dès-décembre"
- },
- {
-  "id": "6b0d910fe33cb2468cfd66ef",
-  "entreprise": "ARTELIA",
-  "poste": "Alternance - Outils IA pour le bâtiment - Lyon",
-  "lieu": "93400 Saint-Ouen-sur-Seine",
-  "contrat": "Apprentissage",
-  "duree": 12,
-  "publie": "2026-11-30T00:00:00.000Z",
-  "expiration": "2027-01-30T00:00:00.000Z",
-  "domaine": "Data & IA",
-  "url": "https://www.iquesta.com/Offre-Alternance-Outils-Ia-Pour-Le-Batiment-Lyon-artelia-348258.html"
  },
  {
   "id": "6aa86fe99dceff7dd4b89948",
@@ -216,18 +192,6 @@
   "url": "https://jobs.layan.eu/fr/offer-of-layan-1-no-119068/56"
  },
  {
-  "id": "6b07695601bbb0090c4b3861",
-  "entreprise": "CONSTELLATION",
-  "poste": "Alternant Administrateur Cloud et Sécurité H/F",
-  "lieu": "92210 Saint-Cloud",
-  "contrat": "Apprentissage, Professionnalisation",
-  "duree": 24,
-  "publie": "2026-11-25T10:22:33.000Z",
-  "expiration": "2027-01-25T10:22:33.000Z",
-  "domaine": "Systèmes, réseaux & support",
-  "url": "https://r.holeest.com/redirect?jd_token=HWiNzm&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F85863227.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Binformatique%26utm_content%3Dfluxbonnealternance%26utm_term%3D85863227"
- },
- {
   "id": "6b076c3001bbb0090c4b3cf2",
   "entreprise": "ARKEMA France",
   "poste": "Analyste d'étude informatique (10943) (H/F)",
@@ -312,30 +276,6 @@
   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6afed71232bf900d7197aff6/technicien-ne-support-informatique-assistance-et-services-it"
  },
  {
-  "id": "6aff7fabde83093b496e9ff8",
-  "entreprise": "Achat Solutions",
-  "poste": "ALTERNANT CHEF DE PROJET IT - DATA & BUSINESS INTELLIGENCE F/H",
-  "lieu": "92250 La Garenne-Colombes",
-  "contrat": "Apprentissage",
-  "duree": 24,
-  "publie": "2026-11-18T07:41:58.000Z",
-  "expiration": "2027-01-18T07:41:58.000Z",
-  "domaine": "Data & IA",
-  "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179817225W?xtor=#at_medium=affiliate&at_campaign=Export_offres_la_bonne_alternance&at_type=partenaire_export"
- },
- {
-  "id": "6a84d833dadca948717059e7",
-  "entreprise": "ONET SERVICES",
-  "poste": "Chef de Projet Technique H/F",
-  "lieu": "92400 Courbevoie",
-  "contrat": "Apprentissage, Professionnalisation",
-  "duree": null,
-  "publie": "2026-11-17T22:08:45.000Z",
-  "expiration": "2027-01-17T22:08:45.000Z",
-  "domaine": "Gestion de projet & produit",
-  "url": "https://r.holeest.com/redirect?jd_token=Hcoy8s&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F82362541.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Brecherche%26utm_content%3Dfluxbonnealternance%26utm_term%3D82362541"
- },
- {
   "id": "6aac64a46b0f1ab1a51ecaa1",
   "entreprise": "Starboost",
   "poste": "Chef de Projet Digital en Alternance H/F",
@@ -346,18 +286,6 @@
   "expiration": "2027-01-17T22:07:20.000Z",
   "domaine": "Gestion de projet & produit",
   "url": "https://r.holeest.com/redirect?jd_token=pJ4gor&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F83480825.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Binformatique%26utm_content%3Dfluxbonnealternance%26utm_term%3D83480825"
- },
- {
-  "id": "6afce048ed6b081e27618444",
-  "entreprise": "FININFO",
-  "poste": "Technicien Support H/F en stage H/F",
-  "lieu": "92230 Gennevilliers",
-  "contrat": "Apprentissage",
-  "duree": 6,
-  "publie": "2026-11-17T14:35:12.698Z",
-  "expiration": "2027-01-17T14:35:12.698Z",
-  "domaine": "Systèmes, réseaux & support",
-  "url": "http://app.mytalentplug.com/redirection.aspx?ojid=DKR4y14DoV05mHnbQjZudg=="
  },
  {
   "id": "6a346e5c7f27726a04971118",
@@ -466,30 +394,6 @@
   "expiration": "2027-01-05T11:07:12.000Z",
   "domaine": "Développement",
   "url": "https://r.holeest.com/redirect?jd_token=HbmkKf&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F85186653.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Binformatique%26utm_content%3Dfluxbonnealternance%26utm_term%3D85186653"
- },
- {
-  "id": "6ad93ae32b0b33f74bce64bd",
-  "entreprise": "FRANCE TRAVAIL",
-  "poste": "Apprentissage - chargé.e d'analyse de données de pilotage",
-  "lieu": "75020 Paris 20e Arrondissement",
-  "contrat": "Apprentissage, Professionnalisation",
-  "duree": null,
-  "publie": "2026-11-05T09:21:17.427Z",
-  "expiration": "2027-01-04T09:21:17.427Z",
-  "domaine": "Data & IA",
-  "url": "https://recrute.francetravail.org/Pages/Offre/detailoffre.aspx?idOffre=90734&idOrigine=502&LCID=1036&offerReference=2026-90734"
- },
- {
-  "id": "6aebbd1fcc766074572b5e12",
-  "entreprise": "Layan",
-  "poste": "Support aux utilisateurs en informatique (H/F)",
-  "lieu": "75013 Paris 13e Arrondissement",
-  "contrat": "Apprentissage",
-  "duree": 6,
-  "publie": "2026-11-04T06:05:39.613Z",
-  "expiration": "2027-01-04T06:05:39.613Z",
-  "domaine": "Systèmes, réseaux & support",
-  "url": "https://jobs.layan.eu/fr/offer-of-layan-1-no-115705/56"
  },
  {
   "id": "6ae311e4149b034bd056d8c1",
