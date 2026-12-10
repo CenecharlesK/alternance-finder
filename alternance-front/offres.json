@@ -1,5 +1,53 @@
 [
  {
+  "id": "6b19dd667350239bcf44f17d",
+  "entreprise": "EXCELLENCE ONLINE DISTRIBUTION",
+  "poste": "Chargé(e) de veille et déploiement d'outils IA H/F",
+  "lieu": "24 RUE LAENNEC 93700 DRANCY",
+  "contrat": "Apprentissage",
+  "duree": 12,
+  "publie": "2026-12-09T22:59:50.452Z",
+  "expiration": "2027-02-09T00:00:00.000Z",
+  "domaine": "Data & IA",
+  "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6b19dd667350239bcf44f17d/chargé-e-de-veille-et-déploiement-d-outils-ia-h-f"
+ },
+ {
+  "id": "6b19dd490e90dac97d6d509a",
+  "entreprise": "EXCELLENCE ONLINE DISTRIBUTION",
+  "poste": "Chargé(e) de veille et déploiement d'outils IA H/F",
+  "lieu": "24 RUE LAENNEC 93700 DRANCY",
+  "contrat": "Apprentissage",
+  "duree": 12,
+  "publie": "2026-12-09T22:59:20.755Z",
+  "expiration": "2027-02-09T00:00:00.000Z",
+  "domaine": "Data & IA",
+  "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6b19dd490e90dac97d6d509a/chargé-e-de-veille-et-déploiement-d-outils-ia-h-f"
+ },
+ {
+  "id": "6b19de19be906286c1492db2",
+  "entreprise": "CARGLASS S.A.S.",
+  "poste": "Alternant Business Développeur H/F",
+  "lieu": "92400 Courbevoie",
+  "contrat": "Apprentissage, Professionnalisation",
+  "duree": 12,
+  "publie": "2026-12-09T12:57:30.000Z",
+  "expiration": "2027-02-09T12:57:30.000Z",
+  "domaine": "Développement",
+  "url": "https://r.holeest.com/redirect?jd_token=LOygSy&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F86333765.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Bcommerce%26utm_content%3Dfluxbonnealternance%26utm_term%3D86333765"
+ },
+ {
+  "id": "6a9f35f6200ee040c1191cc5",
+  "entreprise": "SPIE OPERATIONS",
+  "poste": "Alternant Run Applicatif & Chef de Projet IT H/F",
+  "lieu": "Route de Pontoise 95300 Ennery",
+  "contrat": "Apprentissage, Professionnalisation",
+  "duree": 12,
+  "publie": "2026-12-08T22:05:27.000Z",
+  "expiration": "2027-02-08T22:05:27.000Z",
+  "domaine": "Gestion de projet & produit",
+  "url": "https://r.holeest.com/redirect?jd_token=pJ4gxe&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F83091791.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Binformatique%26utm_content%3Dfluxbonnealternance%26utm_term%3D83091791"
+ },
+ {
   "id": "6b17b612f06e1d7814c49ec4",
   "entreprise": "ARTELIA",
   "poste": "Alternance - Outils IA pour le bâtiment",
@@ -34,18 +82,6 @@
   "expiration": "2027-02-06T12:02:17.000Z",
   "domaine": "Systèmes, réseaux & support",
   "url": "https://r.holeest.com/redirect?jd_token=L3a2JY&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F86229697.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Binformatique%26utm_content%3Dfluxbonnealternance%26utm_term%3D86229697"
- },
- {
-  "id": "6aed0b9ccc766074572b6040",
-  "entreprise": "FM FRANCE",
-  "poste": "Alternant Développeur et Maintenance Informatique H/F",
-  "lieu": "77610 Fontenay-Trésigny",
-  "contrat": "Apprentissage, Professionnalisation",
-  "duree": 24,
-  "publie": "2026-12-05T22:10:28.000Z",
-  "expiration": "2027-02-05T22:10:28.000Z",
-  "domaine": "Développement",
-  "url": "https://r.holeest.com/redirect?jd_token=HbmkKf&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F85186653.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Binformatique%26utm_content%3Dfluxbonnealternance%26utm_term%3D85186653"
  },
  {
   "id": "6b149a822cebe08e43e78775",
@@ -228,18 +264,6 @@
   "url": "https://www.pass.fonction-publique.gouv.fr/offre/apprentie-ingenieur-ou-etudiant-en-master-2-specialise-en-data-engineering-systemes"
  },
  {
-  "id": "6b061abede83093b496ecbe8",
-  "entreprise": "",
-  "poste": "Alternante en web sécurité (H/F)",
-  "lieu": "78280 Guyancourt",
-  "contrat": "Apprentissage",
-  "duree": 12,
-  "publie": "2026-11-24T10:05:30.246Z",
-  "expiration": "2027-01-24T10:05:30.246Z",
-  "domaine": "Développement",
-  "url": "https://candidat.francetravail.fr/offres/recherche/detail/216TTGM"
- },
- {
   "id": "6ada88bdd61b4915a03dcb0b",
   "entreprise": "CARREFOUR HYPERMARCHES",
   "poste": "Carrefour Links Chef de Projet Data - Alternance H/F",
@@ -274,18 +298,6 @@
   "expiration": "2027-01-17T22:07:20.000Z",
   "domaine": "Gestion de projet & produit",
   "url": "https://r.holeest.com/redirect?jd_token=pJ4gor&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F83480825.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Binformatique%26utm_content%3Dfluxbonnealternance%26utm_term%3D83480825"
- },
- {
-  "id": "6a346e5c7f27726a04971118",
-  "entreprise": "CMA CGM",
-  "poste": "Alternance - Assistant Chef de Projet Digital Performance H/F",
-  "lieu": "75001 Paris",
-  "contrat": "Apprentissage, Professionnalisation",
-  "duree": null,
-  "publie": "2026-11-16T22:10:30.000Z",
-  "expiration": "2027-01-16T22:10:30.000Z",
-  "domaine": "Gestion de projet & produit",
-  "url": "https://r.holeest.com/redirect?jd_token=GQx50t&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F80260796.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2B%7Bseo_domain%7D%26utm_content%3Dfluxbonnealternance%26utm_term%3D80260796"
  },
  {
   "id": "6afb8f5bed6b081e27617b5f",
@@ -324,18 +336,6 @@
   "url": "https://jobs.makesense.org/fr/jobs/alter-si-stage-fin-detude-ou-alternance-stage-consultante-bi-hf-kc4dhdaB0wRSBbXO7ycn?source=france_travail"
  },
  {
-  "id": "6af79a6f6c7c8924df537415",
-  "entreprise": "",
-  "poste": "Alternante en web sécurité (H/F)",
-  "lieu": "78280 Guyancourt",
-  "contrat": "Apprentissage",
-  "duree": 12,
-  "publie": "2026-11-13T16:35:04.906Z",
-  "expiration": "2027-01-13T16:35:04.906Z",
-  "domaine": "Développement",
-  "url": "https://candidat.francetravail.fr/offres/recherche/detail/216KPBV"
- },
- {
   "id": "6af5eaa7c3367d6aa4c193d7",
   "entreprise": "ITIC PARIS",
   "poste": "Développeur / Développeuse de sécurité des systèmes d'information",
@@ -346,41 +346,5 @@
   "expiration": "2027-01-12T00:00:00.000Z",
   "domaine": "Cybersécurité",
   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6af5eaa7c3367d6aa4c193d7/développeur-développeuse-de-sécurité-des-systèmes-d-information"
- },
- {
-  "id": "6a9f35f6200ee040c1191cc5",
-  "entreprise": "SPIE OPERATIONS",
-  "poste": "Alternant Run Applicatif & Chef de Projet IT H/F",
-  "lieu": "Route de Pontoise 95300 Ennery",
-  "contrat": "Apprentissage, Professionnalisation",
-  "duree": 12,
-  "publie": "2026-11-07T22:08:09.000Z",
-  "expiration": "2027-01-07T22:08:09.000Z",
-  "domaine": "Gestion de projet & produit",
-  "url": "https://r.holeest.com/redirect?jd_token=pJ4gxe&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F83091791.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Binformatique%26utm_content%3Dfluxbonnealternance%26utm_term%3D83091791"
- },
- {
-  "id": "6ae311e4149b034bd056d8c1",
-  "entreprise": "MINISTERE DES ARMEES",
-  "poste": "INGENIEUR DE LA CONNAISSANCE ET PILOTAGE PROJETS DONNEES",
-  "lieu": "14 RUE SAINT-DOMINIQUE 75007 PARIS",
-  "contrat": "Apprentissage",
-  "duree": 24,
-  "publie": "2026-10-29T09:29:08.445Z",
-  "expiration": "2026-12-29T00:00:00.000Z",
-  "domaine": "Data & IA",
-  "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6ae311e4149b034bd056d8c1/ingenieur-de-la-connaissance-et-pilotage-projets-donnees"
- },
- {
-  "id": "6ae282a8bfbdb64c1a6a0954",
-  "entreprise": "Inserm",
-  "poste": "APPRENTI INGÉNIEUR INFORMATIQUE - H/F",
-  "lieu": "75015 Paris 15e Arrondissement",
-  "contrat": "Apprentissage",
-  "duree": 12,
-  "publie": "2026-10-28T19:36:04.943Z",
-  "expiration": "2026-12-28T19:36:04.943Z",
-  "domaine": "Systèmes, réseaux & support",
-  "url": "https://inserm.softy.pro/offre/212913?idt=5&h=2129130"
  }
 ]
