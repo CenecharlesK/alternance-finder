@@ -1,5 +1,17 @@
 [
  {
+  "id": "6b1b321825206387298991ee",
+  "entreprise": "YOTTA - Agence de communication responsable & studio",
+  "poste": "Stage ou alternance : Web, systèmes d'information et automatisation (H/F)",
+  "lieu": "75001 Paris",
+  "contrat": "Apprentissage",
+  "duree": 12,
+  "publie": "2026-12-10T18:31:10.329Z",
+  "expiration": "2027-02-10T18:31:10.329Z",
+  "domaine": "Développement",
+  "url": "https://jobs.makesense.org/fr/jobs/yotta-agence-de-communication-responsable-et-studio-video-stage-ou-alternance-web-systemes-dinformation-et-automatisation-kzDgwKrW2OarZg1tb07T?source=france_travail"
+ },
+ {
   "id": "6b19dd667350239bcf44f17d",
   "entreprise": "EXCELLENCE ONLINE DISTRIBUTION",
   "poste": "Chargé(e) de veille et déploiement d'outils IA H/F",
@@ -22,6 +34,18 @@
   "expiration": "2027-02-09T00:00:00.000Z",
   "domaine": "Data & IA",
   "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6b19dd490e90dac97d6d509a/chargé-e-de-veille-et-déploiement-d-outils-ia-h-f"
+ },
+ {
+  "id": "6af251a9cc766074572b76cd",
+  "entreprise": "ARKEMA FRANCE",
+  "poste": "Alternant Web Analytics & Performance H/F",
+  "lieu": "92800 Puteaux",
+  "contrat": "Apprentissage, Professionnalisation",
+  "duree": null,
+  "publie": "2026-12-09T22:17:47.000Z",
+  "expiration": "2027-02-09T22:17:47.000Z",
+  "domaine": "Développement",
+  "url": "https://r.holeest.com/redirect?jd_token=GPY0jf&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F85337883.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2B%7Bseo_domain%7D%26utm_content%3Dfluxbonnealternance%26utm_term%3D85337883"
  },
  {
   "id": "6b19de19be906286c1492db2",
@@ -192,18 +216,6 @@
   "url": "https://r.holeest.com/redirect?jd_token=Hlo1rw&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F80733348.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2B%7Bseo_domain%7D%26utm_content%3Dfluxbonnealternance%26utm_term%3D80733348"
  },
  {
-  "id": "6b099851171cda10bc30def9",
-  "entreprise": "INSTITUT FRANCAIS DE FORMATION PROFESSIONNELLE A&A",
-  "poste": "Technicien / Technicienne réseau informatique",
-  "lieu": "9 ALLEE DE L'ARCHE 92400 COURBEVOIE",
-  "contrat": "Apprentissage",
-  "duree": 24,
-  "publie": "2026-11-27T14:48:49.572Z",
-  "expiration": "2027-01-27T00:00:00.000Z",
-  "domaine": "Systèmes, réseaux & support",
-  "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6b099851171cda10bc30def9/technicien-technicienne-réseau-informatique"
- },
- {
   "id": "6b08baeb01bbb0090c4b3f12",
   "entreprise": "MUTUELLE GENERALE EDUCATION NATIONALE",
   "poste": "Alternance Data & IA Chargé·e de la Qualité des Données H/F",
@@ -214,18 +226,6 @@
   "expiration": "2027-01-26T15:27:32.000Z",
   "domaine": "Data & IA",
   "url": "https://r.holeest.com/redirect?jd_token=Ih2Fhg&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F85913926.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2B%7Bseo_domain%7D%26utm_content%3Dfluxbonnealternance%26utm_term%3D85913926"
- },
- {
-  "id": "6b08448173741f560d637060",
-  "entreprise": "ITIC PARIS",
-  "poste": "Technicien(ne) Support Informatique – Systèmes, Réseaux et Sécurité",
-  "lieu": "190b Boulevard de Charonne 75020 Paris",
-  "contrat": "Apprentissage, Professionnalisation",
-  "duree": 12,
-  "publie": "2026-11-26T14:38:56.523Z",
-  "expiration": "2027-01-26T00:00:00.000Z",
-  "domaine": "Systèmes, réseaux & support",
-  "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6b08448173741f560d637060/technicien-ne-support-informatique-systèmes-réseaux-et-sécurité"
  },
  {
   "id": "6b08ba0601bbb0090c4b3dfe",
@@ -252,18 +252,6 @@
   "url": "https://arkema-france.contactrh.com/jobs/6469/44594313"
  },
  {
-  "id": "6b11f4884ff2f5008fffd7d7",
-  "entreprise": "Ministère de l'Intérieur",
-  "poste": "Apprenti(e)- ingénieur ou étudiant en Master 2 spécialisé en data Engineering / systèmes d’information et valorisation des données environnementales",
-  "lieu": "92130 Issy-les-Moulineaux",
-  "contrat": "Apprentissage",
-  "duree": 24,
-  "publie": "2026-11-24T11:04:09.000Z",
-  "expiration": "2027-02-14T23:00:00.000Z",
-  "domaine": "Data & IA",
-  "url": "https://www.pass.fonction-publique.gouv.fr/offre/apprentie-ingenieur-ou-etudiant-en-master-2-specialise-en-data-engineering-systemes"
- },
- {
   "id": "6ada88bdd61b4915a03dcb0b",
   "entreprise": "CARREFOUR HYPERMARCHES",
   "poste": "Carrefour Links Chef de Projet Data - Alternance H/F",
@@ -274,30 +262,6 @@
   "expiration": "2027-01-22T06:25:36.000Z",
   "domaine": "Data & IA",
   "url": "https://r.holeest.com/redirect?jd_token=ALeeuo&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F84711906.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2B%7Bseo_domain%7D%26utm_content%3Dfluxbonnealternance%26utm_term%3D84711906"
- },
- {
-  "id": "6afed71232bf900d7197aff6",
-  "entreprise": "ITIC PARIS",
-  "poste": "Technicien(ne) Support Informatique – Assistance et Services IT",
-  "lieu": "190b Boulevard de Charonne 75020 Paris",
-  "contrat": "Apprentissage, Professionnalisation",
-  "duree": 12,
-  "publie": "2026-11-19T11:01:38.268Z",
-  "expiration": "2027-01-19T00:00:00.000Z",
-  "domaine": "Systèmes, réseaux & support",
-  "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6afed71232bf900d7197aff6/technicien-ne-support-informatique-assistance-et-services-it"
- },
- {
-  "id": "6aac64a46b0f1ab1a51ecaa1",
-  "entreprise": "Starboost",
-  "poste": "Chef de Projet Digital en Alternance H/F",
-  "lieu": "75001 Paris",
-  "contrat": "Apprentissage, Professionnalisation",
-  "duree": 12,
-  "publie": "2026-11-17T22:07:20.000Z",
-  "expiration": "2027-01-17T22:07:20.000Z",
-  "domaine": "Gestion de projet & produit",
-  "url": "https://r.holeest.com/redirect?jd_token=pJ4gor&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F83480825.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Binformatique%26utm_content%3Dfluxbonnealternance%26utm_term%3D83480825"
  },
  {
   "id": "6afb8f5bed6b081e27617b5f",
@@ -334,17 +298,5 @@
   "expiration": "2027-01-13T18:31:29.377Z",
   "domaine": "Data & IA",
   "url": "https://jobs.makesense.org/fr/jobs/alter-si-stage-fin-detude-ou-alternance-stage-consultante-bi-hf-kc4dhdaB0wRSBbXO7ycn?source=france_travail"
- },
- {
-  "id": "6af5eaa7c3367d6aa4c193d7",
-  "entreprise": "ITIC PARIS",
-  "poste": "Développeur / Développeuse de sécurité des systèmes d'information",
-  "lieu": "190b Boulevard de Charonne 75020 Paris",
-  "contrat": "Apprentissage",
-  "duree": 6,
-  "publie": "2026-11-12T16:34:47.905Z",
-  "expiration": "2027-01-12T00:00:00.000Z",
-  "domaine": "Cybersécurité",
-  "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6af5eaa7c3367d6aa4c193d7/développeur-développeuse-de-sécurité-des-systèmes-d-information"
  }
 ]
