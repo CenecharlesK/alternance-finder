@@ -1,5 +1,17 @@
 [
  {
+  "id": "6b201f207ed22d1fd9d93e18",
+  "entreprise": "PONGERS",
+  "poste": "Expert / Experte en sécurité des systèmes d'information",
+  "lieu": "61 RUE DE LYON 75012 PARIS",
+  "contrat": "Apprentissage",
+  "duree": 12,
+  "publie": "2026-12-14T16:53:52.984Z",
+  "expiration": "2027-02-14T00:00:00.000Z",
+  "domaine": "Cybersécurité",
+  "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6b201f207ed22d1fd9d93e18/expert-experte-en-sécurité-des-systèmes-d-information"
+ },
+ {
   "id": "6b1d07b1285fb2371c223b39",
   "entreprise": "DECATHLON FRANCE",
   "poste": "Software Engineer - REPAIR [Engineering] (f/m/d)",
@@ -180,18 +192,6 @@
   "url": "https://r.holeest.com/redirect?jd_token=JYl3Rv&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F86094407.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Binformatique%26utm_content%3Dfluxbonnealternance%26utm_term%3D86094407"
  },
  {
-  "id": "6b0ff7b977ee65eb6bc92d1c",
-  "entreprise": "ITIC PARIS",
-  "poste": "Alternant(e) Technicien(ne) Support Informatique – Digital Workplace, Systèmes et Réseaux",
-  "lieu": "190b Boulevard de Charonne 75020 Paris",
-  "contrat": "Apprentissage",
-  "duree": 12,
-  "publie": "2026-12-02T10:49:29.158Z",
-  "expiration": "2027-02-02T00:00:00.000Z",
-  "domaine": "Systèmes, réseaux & support",
-  "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6b0ff7b977ee65eb6bc92d1c/alternant-e-technicien-ne-support-informatique-digital-workplace-systèmes-et-réseaux"
- },
- {
   "id": "6b10a3334ff2f5008fffcf03",
   "entreprise": "CAPIVISION",
   "poste": "Assistant(e) de gestion - CAR DATA SA - 92 - IGF F/H",
@@ -262,18 +262,6 @@
   "expiration": "2027-01-26T15:27:32.000Z",
   "domaine": "Data & IA",
   "url": "https://r.holeest.com/redirect?jd_token=Ih2Fhg&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F85913926.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2B%7Bseo_domain%7D%26utm_content%3Dfluxbonnealternance%26utm_term%3D85913926"
- },
- {
-  "id": "6b08ba0601bbb0090c4b3dfe",
-  "entreprise": "Ministère des Armées",
-  "poste": "Apprenti(e) Data Scientist",
-  "lieu": "75015 Paris 15e Arrondissement",
-  "contrat": "Apprentissage",
-  "duree": 12,
-  "publie": "2026-11-26T07:43:10.000Z",
-  "expiration": "2027-11-14T22:00:00.000Z",
-  "domaine": "Data & IA",
-  "url": "https://www.pass.fonction-publique.gouv.fr/offre/apprentie-data-scientist-17"
  },
  {
   "id": "6b076c3001bbb0090c4b3cf2",
