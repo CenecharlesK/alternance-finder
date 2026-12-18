@@ -1,5 +1,17 @@
 [
  {
+  "id": "6b246ca54a20adeb8549059b",
+  "entreprise": "ETIAH",
+  "poste": "DEVELOPPEUR FONCIER (H/F)",
+  "lieu": "78000 Versailles",
+  "contrat": "Apprentissage",
+  "duree": 12,
+  "publie": "2026-12-17T09:06:55.250Z",
+  "expiration": "2027-02-17T09:06:55.250Z",
+  "domaine": "Développement",
+  "url": "https://candidat.francetravail.fr/offres/recherche/detail/217SSLW"
+ },
+ {
   "id": "6b239e5eec80293a23cae6fd",
   "entreprise": "FRAMATOME",
   "poste": "Alternance – Développement d'un code d'analyse des efforts hydrauliques en Python F/H",
@@ -10,6 +22,18 @@
   "expiration": "2027-01-16T08:30:01.000Z",
   "domaine": "Développement",
   "url": "https://framatome-career.talent-soft.com/offre-de-emploi/emploi-alternance-developpement-d-un-code-d-analyse-des-efforts-hydrauliques-en-python-f-h_28532.aspx"
+ },
+ {
+  "id": "6b246a134a20adeb85490262",
+  "entreprise": "EDF",
+  "poste": "Alternance – Développement d'un code d'analyse des efforts hydrauliques en Python F/H",
+  "lieu": "la Défense 92800 Puteaux",
+  "contrat": "Apprentissage, Professionnalisation",
+  "duree": null,
+  "publie": "2026-12-17T00:00:00.000Z",
+  "expiration": "2027-02-17T00:00:00.000Z",
+  "domaine": "Développement",
+  "url": "https://www.edf.fr/edf-recrute/offre/detail/FRA-REC-2026-28532?idOrigine=502"
  },
  {
   "id": "6b20781d4a20adeb8548f3b2",
