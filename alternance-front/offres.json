@@ -1,5 +1,17 @@
 [
  {
+  "id": "6b2642a4ec80293a23cba65f",
+  "entreprise": "SOLOCAL",
+  "poste": "Alternance — Ingénieur Produit / Data & Expérimentation (F/H)",
+  "lieu": "92100 Boulogne-Billancourt",
+  "contrat": "Apprentissage, Professionnalisation",
+  "duree": null,
+  "publie": "2026-12-19T08:39:00.136Z",
+  "expiration": "2027-01-18T08:30:02.000Z",
+  "domaine": "Data & IA",
+  "url": "https://solocal.flatchr.io/fr/company/solocal//vacancy/gv4a8d0w84vpkxjr-alternance-ingenieur-produit-data-experimentation-f-h/apply/"
+ },
+ {
   "id": "6b246ca54a20adeb8549059b",
   "entreprise": "ETIAH",
   "poste": "DEVELOPPEUR FONCIER (H/F)",
@@ -154,18 +166,6 @@
   "expiration": "2027-02-14T23:00:00.000Z",
   "domaine": "Data & IA",
   "url": "https://www.pass.fonction-publique.gouv.fr/offre/apprentie-ingenieur-ou-etudiant-en-master-2-specialise-en-data-engineering-systemes"
- },
- {
-  "id": "6aff7fabde83093b496e9ff8",
-  "entreprise": "Achat Solutions",
-  "poste": "ALTERNANT CHEF DE PROJET IT - DATA & BUSINESS INTELLIGENCE F/H",
-  "lieu": "92250 La Garenne-Colombes",
-  "contrat": "Apprentissage",
-  "duree": 24,
-  "publie": "2026-11-18T07:41:58.000Z",
-  "expiration": "2027-01-18T07:41:58.000Z",
-  "domaine": "Data & IA",
-  "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179817225W?xtor=#at_medium=affiliate&at_campaign=Export_offres_la_bonne_alternance&at_type=partenaire_export"
  },
  {
   "id": "6afb8f5bed6b081e27617b5f",
