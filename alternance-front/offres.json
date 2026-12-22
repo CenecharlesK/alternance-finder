@@ -1,5 +1,29 @@
 [
  {
+  "id": "6b2a380cc1b7c9a2b4aa370f",
+  "entreprise": "EXPERIS FRANCE",
+  "poste": "Technicien informatique H/F",
+  "lieu": "Rue Anatole France 78700 Conflans-Sainte-Honorine",
+  "contrat": "Apprentissage, Professionnalisation",
+  "duree": 0,
+  "publie": "2026-12-22T08:42:52.000Z",
+  "expiration": "2026-12-29T08:42:52.000Z",
+  "domaine": "Systèmes, réseaux & support",
+  "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6b2a380cc1b7c9a2b4aa370f/technicien-informatique-h-f"
+ },
+ {
+  "id": "6b29b2ccf9e5dda300a73c68",
+  "entreprise": "ETIAH",
+  "poste": "DEVELOPPEUR FONCIER (H/F)",
+  "lieu": "78000 Versailles",
+  "contrat": "Apprentissage",
+  "duree": 12,
+  "publie": "2026-12-21T08:39:29.973Z",
+  "expiration": "2027-02-21T08:39:29.973Z",
+  "domaine": "Développement",
+  "url": "https://candidat.francetravail.fr/offres/recherche/detail/217VWWS"
+ },
+ {
   "id": "6b2642a4ec80293a23cba65f",
   "entreprise": "SOLOCAL",
   "poste": "Alternance — Ingénieur Produit / Data & Expérimentation (F/H)",
@@ -10,18 +34,6 @@
   "expiration": "2027-01-18T08:30:02.000Z",
   "domaine": "Data & IA",
   "url": "https://solocal.flatchr.io/fr/company/solocal//vacancy/gv4a8d0w84vpkxjr-alternance-ingenieur-produit-data-experimentation-f-h/apply/"
- },
- {
-  "id": "6b246ca54a20adeb8549059b",
-  "entreprise": "ETIAH",
-  "poste": "DEVELOPPEUR FONCIER (H/F)",
-  "lieu": "78000 Versailles",
-  "contrat": "Apprentissage",
-  "duree": 12,
-  "publie": "2026-12-17T09:06:55.250Z",
-  "expiration": "2027-02-17T09:06:55.250Z",
-  "domaine": "Développement",
-  "url": "https://candidat.francetravail.fr/offres/recherche/detail/217SSLW"
  },
  {
   "id": "6b239e5eec80293a23cae6fd",
